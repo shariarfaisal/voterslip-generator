@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		034E21F81F55E594DFA130D4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6B15808E62C4AA167BC77079 /* Assets.xcassets */; };
+		14EF16FC22AF70D0D4DBBA33 /* libapp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = C01DBA767B4CF1CF02BEB84B /* libapp.a */; };
+		1BFBB4183E9EBFA759DFB64E /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 69E765EBB8BB41658CF234CC /* CoreGraphics.framework */; };
+		20BB5004C8B73DAA0AA66005 /* assets in Resources */ = {isa = PBXBuildFile; fileRef = CCA600116105E971CAA542D5 /* assets */; };
+		365150096D1FD865D156C2CB /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 15306F133A9AFF38AB19F5DF /* QuartzCore.framework */; };
+		45693C6554FDF1D326E91057 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62EA59ED0016AE2242D71FE2 /* UIKit.framework */; };
+		4B64BA1D26374A82C2182E41 /* main.mm in Sources */ = {isa = PBXBuildFile; fileRef = 36F452A11ECB237DE48027B5 /* main.mm */; };
+		612B70811FC25F20B005968B /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C58E4E4094D1DAB509ACE910 /* Metal.framework */; };
+		6140C32C6783B3C51C351E5C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 3A0F89F605EF6EC30A28FAFD /* LaunchScreen.storyboard */; };
+		AE7B6162E22C1E374DD8FF7C /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2F55FA47011544C0DB043D83 /* Security.framework */; };
+		D12DD3A23FA6B4599A237DC0 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 19497E3DDDBEFE0E3DFB7841 /* MetalKit.framework */; };
+		FEFDA68C95DC5C9AC5CC27E9 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C88C4E1A7E93D5CE522C1D55 /* WebKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		107B7043F54B968C70C07E30 /* voterslip-studio_iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "voterslip-studio_iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		15306F133A9AFF38AB19F5DF /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		19497E3DDDBEFE0E3DFB7841 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		2F55FA47011544C0DB043D83 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		320CC4E389AD24B123E84583 /* ec_bangla.rs */ = {isa = PBXFileReference; path = ec_bangla.rs; sourceTree = "<group>"; };
+		36F452A11ECB237DE48027B5 /* main.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = main.mm; sourceTree = "<group>"; };
+		3A0F89F605EF6EC30A28FAFD /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		49D9998A4579E464A0B0758F /* bg_remove.rs */ = {isa = PBXFileReference; path = bg_remove.rs; sourceTree = "<group>"; };
+		4F18FF358E33F32F9B8830F0 /* excel_parser.rs */ = {isa = PBXFileReference; path = excel_parser.rs; sourceTree = "<group>"; };
+		62EA59ED0016AE2242D71FE2 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		69E765EBB8BB41658CF234CC /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		6B15808E62C4AA167BC77079 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6CAF5AA67830CE5B59311E0C /* typst_export.rs */ = {isa = PBXFileReference; path = typst_export.rs; sourceTree = "<group>"; };
+		786FEFAD42C914CF14881694 /* models.rs */ = {isa = PBXFileReference; path = models.rs; sourceTree = "<group>"; };
+		81E8D3EB2571AFFACF2B708D /* pdf_parser.rs */ = {isa = PBXFileReference; path = pdf_parser.rs; sourceTree = "<group>"; };
+		832D79AC640C586A8D70E8EC /* voterslip-studio_iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "voterslip-studio_iOS.entitlements"; sourceTree = "<group>"; };
+		9A46A2F71EF3B3A6753357C3 /* bindings.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = bindings.h; sourceTree = "<group>"; };
+		9D2DB856508A6AD3025B9E4A /* main.rs */ = {isa = PBXFileReference; path = main.rs; sourceTree = "<group>"; };
+		A7CD75679485B7900F279A15 /* lib.rs */ = {isa = PBXFileReference; path = lib.rs; sourceTree = "<group>"; };
+		AF7CE4DB05E5722A4BFB77E4 /* db.rs */ = {isa = PBXFileReference; path = db.rs; sourceTree = "<group>"; };
+		C01DBA767B4CF1CF02BEB84B /* libapp.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libapp.a; sourceTree = "<group>"; };
+		C58E4E4094D1DAB509ACE910 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		C88C4E1A7E93D5CE522C1D55 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		CCA600116105E971CAA542D5 /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = SOURCE_ROOT; };
+		F8C96C815813DB6FFEB86329 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		116C74338CB0C0197B665B00 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				14EF16FC22AF70D0D4DBBA33 /* libapp.a in Frameworks */,
+				1BFBB4183E9EBFA759DFB64E /* CoreGraphics.framework in Frameworks */,
+				612B70811FC25F20B005968B /* Metal.framework in Frameworks */,
+				D12DD3A23FA6B4599A237DC0 /* MetalKit.framework in Frameworks */,
+				365150096D1FD865D156C2CB /* QuartzCore.framework in Frameworks */,
+				AE7B6162E22C1E374DD8FF7C /* Security.framework in Frameworks */,
+				45693C6554FDF1D326E91057 /* UIKit.framework in Frameworks */,
+				FEFDA68C95DC5C9AC5CC27E9 /* WebKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D65990430C7DB09B57F728E /* Externals */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Externals;
+			sourceTree = "<group>";
+		};
+		21BAA476CE69A79F87DDC6A2 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				69E765EBB8BB41658CF234CC /* CoreGraphics.framework */,
+				C01DBA767B4CF1CF02BEB84B /* libapp.a */,
+				C58E4E4094D1DAB509ACE910 /* Metal.framework */,
+				19497E3DDDBEFE0E3DFB7841 /* MetalKit.framework */,
+				15306F133A9AFF38AB19F5DF /* QuartzCore.framework */,
+				2F55FA47011544C0DB043D83 /* Security.framework */,
+				62EA59ED0016AE2242D71FE2 /* UIKit.framework */,
+				C88C4E1A7E93D5CE522C1D55 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		43B74C2AFC60244C0D3992F3 /* bindings */ = {
+			isa = PBXGroup;
+			children = (
+				9A46A2F71EF3B3A6753357C3 /* bindings.h */,
+			);
+			path = bindings;
+			sourceTree = "<group>";
+		};
+		4C55D55E04014CA9C123B0EC /* src */ = {
+			isa = PBXGroup;
+			children = (
+				49D9998A4579E464A0B0758F /* bg_remove.rs */,
+				AF7CE4DB05E5722A4BFB77E4 /* db.rs */,
+				320CC4E389AD24B123E84583 /* ec_bangla.rs */,
+				4F18FF358E33F32F9B8830F0 /* excel_parser.rs */,
+				A7CD75679485B7900F279A15 /* lib.rs */,
+				9D2DB856508A6AD3025B9E4A /* main.rs */,
+				786FEFAD42C914CF14881694 /* models.rs */,
+				81E8D3EB2571AFFACF2B708D /* pdf_parser.rs */,
+				6CAF5AA67830CE5B59311E0C /* typst_export.rs */,
+			);
+			name = src;
+			path = ../../src;
+			sourceTree = "<group>";
+		};
+		6C7B6CF3E03DDDF672F11D68 = {
+			isa = PBXGroup;
+			children = (
+				CCA600116105E971CAA542D5 /* assets */,
+				6B15808E62C4AA167BC77079 /* Assets.xcassets */,
+				3A0F89F605EF6EC30A28FAFD /* LaunchScreen.storyboard */,
+				1D65990430C7DB09B57F728E /* Externals */,
+				763955A0EE39EFE0FE8044BA /* Sources */,
+				4C55D55E04014CA9C123B0EC /* src */,
+				A82F361A3FF777C7BAF2297E /* voterslip-studio_iOS */,
+				21BAA476CE69A79F87DDC6A2 /* Frameworks */,
+				D03F43D16800D7B15FCBBA87 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		763955A0EE39EFE0FE8044BA /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				E8C7961FA79F82981187B41B /* voterslip-studio */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A82F361A3FF777C7BAF2297E /* voterslip-studio_iOS */ = {
+			isa = PBXGroup;
+			children = (
+				F8C96C815813DB6FFEB86329 /* Info.plist */,
+				832D79AC640C586A8D70E8EC /* voterslip-studio_iOS.entitlements */,
+			);
+			path = "voterslip-studio_iOS";
+			sourceTree = "<group>";
+		};
+		D03F43D16800D7B15FCBBA87 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				107B7043F54B968C70C07E30 /* voterslip-studio_iOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8C7961FA79F82981187B41B /* voterslip-studio */ = {
+			isa = PBXGroup;
+			children = (
+				36F452A11ECB237DE48027B5 /* main.mm */,
+				43B74C2AFC60244C0D3992F3 /* bindings */,
+			);
+			path = "voterslip-studio";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5912187FCF22E6A31FF65708 /* voterslip-studio_iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA6E4C2D0FBA3BBEF2540229 /* Build configuration list for PBXNativeTarget "voterslip-studio_iOS" */;
+			buildPhases = (
+				AB84EC4B774C5FD7AC153577 /* Build Rust Code */,
+				88C0F27DB244561CC4F6D766 /* Sources */,
+				CC6D796F7CC6913EC6C64122 /* Resources */,
+				116C74338CB0C0197B665B00 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "voterslip-studio_iOS";
+			packageProductDependencies = (
+			);
+			productName = "voterslip-studio_iOS";
+			productReference = 107B7043F54B968C70C07E30 /* voterslip-studio_iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A1B89F1275B630EE280A6EB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 131B152E146946F35F8392E9 /* Build configuration list for PBXProject "voterslip-studio" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6C7B6CF3E03DDDF672F11D68;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D03F43D16800D7B15FCBBA87 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5912187FCF22E6A31FF65708 /* voterslip-studio_iOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC6D796F7CC6913EC6C64122 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				034E21F81F55E594DFA130D4 /* Assets.xcassets in Resources */,
+				6140C32C6783B3C51C351E5C /* LaunchScreen.storyboard in Resources */,
+				20BB5004C8B73DAA0AA66005 /* assets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		AB84EC4B774C5FD7AC153577 /* Build Rust Code */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Build Rust Code";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/Externals/x86_64/${CONFIGURATION}/libapp.a",
+				"$(SRCROOT)/Externals/arm64/${CONFIGURATION}/libapp.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "pnpm tauri ios xcode-script -v --platform \"${PLATFORM_DISPLAY_NAME:?}\" --sdk-root \"${SDKROOT:?}\" --framework-search-paths \"${FRAMEWORK_SEARCH_PATHS:?}\" --header-search-paths \"${HEADER_SEARCH_PATHS:?}\" --gcc-preprocessor-definitions \"${GCC_PREPROCESSOR_DEFINITIONS:-}\" --configuration \"${CONFIGURATION:?}\" ${FORCE_COLOR} ${ARCHS:?}\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		88C0F27DB244561CC4F6D766 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B64BA1D26374A82C2182E41 /* main.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2EE577802FE2736DA6A25C01 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = release;
+		};
+		31DAB275F340B319F29DCC3A /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = debug;
+		};
+		33E0048DBBFFBA93DEF1C7C8 /* release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "voterslip-studio_iOS/voterslip-studio_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "voterslip-studio_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.voterslip.studio;
+				PRODUCT_NAME = "VoterSlip Studio";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = release;
+		};
+		735EBFD28BDBE602058BA47E /* debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ARCHS = (
+					arm64,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "voterslip-studio_iOS/voterslip-studio_iOS.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = x86_64;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\".\"",
+				);
+				INFOPLIST_FILE = "voterslip-studio_iOS/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[arch=arm64]" = "$(inherited) $(PROJECT_DIR)/Externals/arm64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				"LIBRARY_SEARCH_PATHS[arch=x86_64]" = "$(inherited) $(PROJECT_DIR)/Externals/x86_64/$(CONFIGURATION) $(SDKROOT)/usr/lib/swift $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/$(PLATFORM_NAME) $(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/$(PLATFORM_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.voterslip.studio;
+				PRODUCT_NAME = "VoterSlip Studio";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALID_ARCHS = arm64;
+			};
+			name = debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		131B152E146946F35F8392E9 /* Build configuration list for PBXProject "voterslip-studio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31DAB275F340B319F29DCC3A /* debug */,
+				2EE577802FE2736DA6A25C01 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+		CA6E4C2D0FBA3BBEF2540229 /* Build configuration list for PBXNativeTarget "voterslip-studio_iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				735EBFD28BDBE602058BA47E /* debug */,
+				33E0048DBBFFBA93DEF1C7C8 /* release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A1B89F1275B630EE280A6EB /* Project object */;
+}

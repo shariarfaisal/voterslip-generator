@@ -163,7 +163,7 @@ export function ProjectsView() {
   );
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6 p-4 md:p-6">
+    <div className="mx-auto w-full max-w-6xl space-y-6 p-4 md:p-6">
       {error && (
         <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
           {error}
@@ -178,7 +178,7 @@ export function ProjectsView() {
       )}
 
       {/* Import Cards */}
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         <button
           onClick={handleImportPdf}
           disabled={!!busy}
@@ -215,7 +215,7 @@ export function ProjectsView() {
       </div>
 
       {/* Saved Projects + Metadata */}
-      <div className="grid gap-6 lg:grid-cols-12">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         <div className="space-y-3 lg:col-span-6">
           <h2 className="text-sm font-semibold uppercase tracking-wider text-slate-500">
             {t(lang, "savedProjects")}

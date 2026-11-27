@@ -103,10 +103,10 @@ export function VotersView() {
   const totalPages = Math.max(1, Math.ceil(result.total_matching / pageSize));
 
   return (
-    <div className="mx-auto max-w-7xl space-y-4 p-4 md:p-6">
+    <div className="mx-auto w-full max-w-7xl space-y-4 p-4 md:p-6">
       {/* Toolbar */}
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4">
-        <div className="relative min-w-[240px] flex-1">
+        <div className="relative w-full min-w-0 sm:w-auto sm:min-w-[240px] sm:flex-1">
           <Search className="absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
           <input
             value={search}
@@ -205,7 +205,7 @@ export function VotersView() {
                   </button>
                 </td>
                 <td className="px-3 py-2 font-medium">{v.serial_no}</td>
-                <td className="px-3 py-2 font-medium text-slate-900">{v.name}</td>
+                <td className="px-3 py-2 font-medium text-slate-900 whitespace-nowrap">{v.name}</td>
                 <td className="px-3 py-2 text-xs text-slate-600">{v.voter_no}</td>
                 <td className="px-3 py-2 text-xs text-slate-700">
                   <div>পিতা: {v.father_name}</div>
