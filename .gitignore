@@ -20,3 +20,6 @@ pnpm-debug.log*
 Thumbs.db
 *.swp
 .idea/
+# Downloaded typst CLI (run scripts/fetch-typst.sh)
+src-tauri/resources/bin/typst
+src-tauri/resources/bin/typst.exe

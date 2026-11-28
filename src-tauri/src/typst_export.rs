@@ -1,6 +1,7 @@
 use std::collections::HashMap;
 use std::path::{Path, PathBuf};
 use std::process::Command;
+use std::sync::OnceLock;
 use std::time::Instant;
 
 use serde::Serialize;
@@ -218,7 +219,19 @@ const TYPST_RENDERER_TEMPLATE: &str = r##"
 }
 "##;
 
+static BUNDLED_TYPST: OnceLock<PathBuf> = OnceLock::new();
+
+/// Records the typst binary shipped inside the app's resources (set once at startup).
+pub fn set_bundled_typst(path: PathBuf) {
+    let _ = BUNDLED_TYPST.set(path);
+}
+
 pub fn find_typst_binary() -> PathBuf {
+    if let Some(p) = BUNDLED_TYPST.get() {
+        if p.exists() {
+            return p.clone();
+        }
+    }
     for candidate in [
         "/opt/homebrew/bin/typst",
         "/usr/local/bin/typst",

@@ -40,7 +40,8 @@
     ],
     "resources": [
       "resources/fonts/*",
-      "resources/assets/*"
+      "resources/assets/*",
+      "resources/bin/*"
     ]
   }
 }

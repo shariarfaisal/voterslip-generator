@@ -686,6 +686,10 @@ pub fn run() {
             let mut font_dirs = Vec::new();
             let mut asset_dirs = Vec::new();
             if let Ok(res_dir) = app.path().resource_dir() {
+                let typst_name = if cfg!(windows) { "typst.exe" } else { "typst" };
+                typst_export::set_bundled_typst(
+                    res_dir.join("resources").join("bin").join(typst_name),
+                );
                 font_dirs.push(res_dir.join("resources").join("fonts"));
                 font_dirs.push(res_dir.join("fonts"));
                 asset_dirs.push(res_dir.join("resources").join("assets"));
